@@ -23,7 +23,7 @@ header {
     background: white url(imagens/fundo-head.png) center center no-repeat;
     background-size: cover;
     color: var(--cor1);
-    height: 90vh;
+    height: 90çvh;
     text-align: center;
     margin: auto;
     padding: 50px;
@@ -345,6 +345,10 @@ footer img {
     
     .background {
         background-image: none;
+    }
+
+    p#setaBaixo {
+        display: none;
     }
 
     main {
