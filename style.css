@@ -23,7 +23,7 @@ header {
     background: white url(imagens/fundo-head.png) center center no-repeat;
     background-size: cover;
     color: var(--cor1);
-    height: 85vh;
+    height: 90vh;
     text-align: center;
     margin: auto;
     padding: 50px;
@@ -81,6 +81,33 @@ p#crp {
     background: var(--cor2) url(imagens/fundo-body.jpg) center center no-repeat;
     background-size: cover;
 }
+
+#setaBaixo {
+    color: var(--cor1);
+    margin-top: 250px;
+    font-size: 1.5em;
+
+    /* Necessário para a animação */
+    display: inline-block;
+    animation: descer 0.9s infinite ease-in-out;
+}
+
+/* Animação */
+@keyframes descer {
+    0% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    50% {
+        transform: translateY(10px);
+        opacity: 0.6;
+    }
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
 
 main {
     background: var(--cor1) url(imagens/fundo-main.png) center center no-repeat;
